@@ -1,0 +1,13 @@
+name = "Timeless Echoes"
+filename = "echoes-0.8-NEOFORGE-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/u4Vtajtq/versions/Iww7eV7o/echoes-0.8-NEOFORGE-1.21.1.jar"
+hash-format = "sha512"
+hash = "4c87cb556c9957011ea752158f452c7f35a8548de43c64ac112d1aabadc6755716ce36b4155f87a5467b242a79ad1b5153f33cbf5e3f105454aa57825e51fe73"
+
+[update]
+[update.modrinth]
+mod-id = "u4Vtajtq"
+version = "Iww7eV7o"

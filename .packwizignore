@@ -1,0 +1,5 @@
+README.md
+.git/
+.gitattributes
+config/resourceful-config-web.json
+config/jei/world/

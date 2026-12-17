@@ -1,0 +1,13 @@
+name = "Small Ships Heraldry"
+filename = "smallshipsheraldry-0.4.1+mc.1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/HDc7v9w9/versions/D0xVwbQZ/smallshipsheraldry-0.4.1%2Bmc.1.21.1-neoforge.jar"
+hash-format = "sha512"
+hash = "7ee7e5e9e76f497eca4e0ef5d0a9813238d55598e8d237072c0a15210ac035888f9319d8bf76fa5ca8d242e60840a2b3d746763ca9766de1d004d2da91306fb2"
+
+[update]
+[update.modrinth]
+mod-id = "HDc7v9w9"
+version = "D0xVwbQZ"
