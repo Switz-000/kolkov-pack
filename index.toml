@@ -669,6 +669,10 @@ file = "config/ferritecore-mixin.toml"
 hash = "b6c85cb392f799ed932ffe8d6051f48a283a0df3f8674acf4f8d89341836e686"
 
 [[files]]
+file = "config/firstaid-common.toml"
+hash = "ab96fd2a9dae77425af2a4af5c0c8e591223be67c59c9aa79ec1c99ea83c0b7c"
+
+[[files]]
 file = "config/flywheel-client.toml"
 hash = "56ae446d10d2eb37b313dc897d6b86a65d06cb74af9e663eb7f67ed04a16fefc"
 
@@ -1445,6 +1449,11 @@ hash = "446a3631f3fd84dfc49d79102149cc9ef42ae6bcdfd771ea6391b496db3649a2"
 metafile = true
 
 [[files]]
+file = "mods/creativecore.pw.toml"
+hash = "737c6a9b9c36d8a6fbe38e026b38618dc75b7f256937340fbb64c9ec7f8a8f56"
+metafile = true
+
+[[files]]
 file = "mods/cristel-lib.pw.toml"
 hash = "08a334ae5565e122d26b819cba16ce784776a10fe100ab2b22de72a5a2bac653"
 metafile = true
@@ -1761,6 +1770,11 @@ metafile = true
 [[files]]
 file = "mods/ping-wheel.pw.toml"
 hash = "650330109d21831664d2ff597c7a90200eda69a1efaca4e9b0b6b6297ac3c364"
+metafile = true
+
+[[files]]
+file = "mods/playerrevive.pw.toml"
+hash = "fda7bbe8fa433091960683217138d6a9511c6e5c459aad5fe86bbd58626a9c0d"
 metafile = true
 
 [[files]]
