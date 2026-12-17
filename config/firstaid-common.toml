@@ -391,7 +391,7 @@ restoreHealth = false
 # Enable stamina and cumulative fatigue.
 enabled = true
 # Stamina spent per second of all-out sprinting, about 150 seconds from full. Work below the critical effort (walking, steady swimming) does not drain it (0.0 to 100.0)
-sprintDrainPerSecond = 0.667
+sprintDrainPerSecond = 0.222
 # Stamina regained per second when resting from empty; recovery slows as the reserve fills and while moving (0.0 to 100.0)
 restRecoveryPerSecond = 3.0
 # Fatigue gained per second of all-out work. Hard activity reaches about 60% within one game day, light walking adds none (0.0 to 100.0)

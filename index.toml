@@ -669,8 +669,12 @@ file = "config/ferritecore-mixin.toml"
 hash = "b6c85cb392f799ed932ffe8d6051f48a283a0df3f8674acf4f8d89341836e686"
 
 [[files]]
+file = "config/firstaid-client.toml"
+hash = "5bb516b4f5bdf7f34ce89f19ffa37b1382b4aec2bb83d00cb5d3089233b68714"
+
+[[files]]
 file = "config/firstaid-common.toml"
-hash = "ab96fd2a9dae77425af2a4af5c0c8e591223be67c59c9aa79ec1c99ea83c0b7c"
+hash = "8fead6b99c238891457c88907dbc8858778ea8004ab7084f73a9c5bc1329d18b"
 
 [[files]]
 file = "config/flywheel-client.toml"
