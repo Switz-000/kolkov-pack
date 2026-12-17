@@ -8,7 +8,7 @@ REPO="${KOLKOV_REPO:-$HOME/kolkov-pack}"
 MC="${INST_MC_DIR:?run from Prism, or set INST_MC_DIR}"
 LOG="$REPO/../kolkov-sync.log"
 # Client-only mods: kept off the server. Same list the server uses.
-CLIENT_ONLY='sodium-* iris-* Essential_* xaerominimap-* xaeroworldmap-* entityculling-* dynamic-fps-* ImmediatelyFast-* chat_heads-* chatanimation-* Controlling-* InvMove-* notenoughanimations-* skinlayers3d-* sound-physics-remastered-* sounds-* MouseTweaks-* modelfix-* lambdynamiclights-* libIPN-* DistantHorizons-* Searchables-* CutThrough-* voxy-* roxy-*'
+CLIENT_ONLY='sodium-* iris-* Essential_* xaerominimap-* xaeroworldmap-* entityculling-* dynamic-fps-* ImmediatelyFast-* chat_heads-* chatanimation-* Controlling-* InvMove-* notenoughanimations-* skinlayers3d-* sound-physics-remastered-* sounds-* MouseTweaks-* modelfix-* lambdynamiclights-* libIPN-* Searchables-* CutThrough-* voxy-* roxy-*'
 # Config files that are per player or per world, never shipped.
 CFG_SKIP=(--exclude 'jei/world/' --exclude 'resourceful-config-web.json' --exclude 'libipn/' --exclude 'crash_assistant/')
 
