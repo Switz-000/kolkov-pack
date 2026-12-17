@@ -638,7 +638,7 @@ hash = "f48425f8dad0dbe60bdd0c32f0bff73a6d8f16b76afb94c9887c6aee492539d9"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "a9b24a99a71884e31d46688c75c924d179dbe76f296c8328e4ad771836378e7c"
+hash = "71ccdd63d040783014839bdebcc9a89efea423c13bb0b9f0a826aa447423914d"
 
 [[files]]
 file = "config/fallingtree.json"
@@ -754,7 +754,7 @@ hash = "4d3264b58c502afaeca3f44e8d2db0843c54b8ba957afd21a2d450fe10dafefb"
 
 [[files]]
 file = "config/iris.properties"
-hash = "e5dc8b799d8ffe3c2fd23debd5136771053c14d20b3750060050a4f5e28bfad5"
+hash = "b6078d03689b60a0f54bdff4923910918c8e3e785ea4e9c1b1e9226620971fc4"
 
 [[files]]
 file = "config/jade/hide-blocks.json"
