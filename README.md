@@ -44,7 +44,7 @@ The repo is a [packwiz](https://packwiz.infra.link/) pack: `mods/*.pw.toml` say 
 
 ### Automatic sync from Prism (Linux)
 
-Run once: `bash <(curl -sL https://raw.githubusercontent.com/Switz-000/kolkov-pack/main/tools/install.sh)`. It clones this repo to `~/kolkov-pack`, installs packwiz if needed and copies `tools/prism-sync.sh` to `~/.local/bin/kolkov-sync`. Set that as the instance's **Post-exit command** in Prism. After every session it adds and removes mods (Modrinth, CurseForge, or plain jars), copies configs, marks client-only mods, commits and pushes. Friends get it on their next Play, the server on its next start.
+Run once: `bash <(curl -sL https://raw.githubusercontent.com/Switz-000/kolkov-pack/main/tools/install.sh)`. It clones this repo to `~/kolkov-pack`, installs packwiz if needed and copies `tools/prism-sync.sh` to `~/.local/bin/kolkov-sync`. Set that as the instance's **Post-exit command** in Prism. After every session it pushes only what you changed since the pack updater last ran (mods you added or removed, configs you edited), so an out-of-date instance can't undo changes pushed from elsewhere. Keep the **Pre-launch command** set too; without it the sync refuses to run. Friends get it on their next Play, the server on its next start.
 
 ### Changing mods by hand, from this folder:
 

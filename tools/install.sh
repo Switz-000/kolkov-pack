@@ -18,7 +18,9 @@ git -C "$REPO" config user.name "Switz-000"
 git -C "$REPO" config user.email "68718458+Switz-000@users.noreply.github.com"
 
 mkdir -p "$(dirname "$BIN")"
-cp "$REPO/tools/prism-sync.sh" "$BIN"; chmod +x "$BIN"
+# A small wrapper, so fixes to tools/prism-sync.sh in the repo apply without reinstalling.
+printf '#!/usr/bin/env bash\ngit -C "%s" pull -q --ff-only\nexec bash "%s/tools/prism-sync.sh" "$@"\n' "$REPO" "$REPO" > "$BIN"
+chmod +x "$BIN"
 
 if ! git -C "$REPO" push --dry-run -q 2>/dev/null; then
   echo
@@ -33,5 +35,7 @@ echo "and set Post-exit command to:"
 echo
 echo "  $BIN"
 echo
-echo "After every game session, new or removed mods and changed configs are pushed to GitHub."
+echo "Keep the Pre-launch command (the pack updater) set as well: the sync pushes only what you changed"
+echo "since the last update, and refuses to run if this instance was never updated."
+echo "After every game session, mods you added or removed and configs you changed are pushed to GitHub."
 echo "Log: $HOME/kolkov-sync.log"
