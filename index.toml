@@ -1,10 +1,6 @@
 hash-format = "sha256"
 
 [[files]]
-file = "config/.stfolder/syncthing-folder-8a88e9.txt"
-hash = "cdf767ac941b3e7c7777d087282ac865ecbe7dcff8429923e1aa3cd823dae68e"
-
-[[files]]
 file = "config/Butchery.toml"
 hash = "1d667a79fa6cdd6398190d0035d069a8f71f053c41d3952cd4bc2a9bb71178a6"
 

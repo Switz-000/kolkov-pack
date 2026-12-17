@@ -1,0 +1,37 @@
+#!/usr/bin/env bash
+# kolkov-pack maintainer setup (Linux). Run once:
+#   bash <(curl -sL https://raw.githubusercontent.com/Switz-000/kolkov-pack/main/tools/install.sh)
+set -euo pipefail
+REPO="$HOME/kolkov-pack"
+BIN="$HOME/.local/bin/kolkov-sync"
+
+need() { command -v "$1" >/dev/null; }
+need git || { echo "Install git first (sudo pacman -S git)"; exit 1; }
+need rsync || { echo "Install rsync first (sudo pacman -S rsync)"; exit 1; }
+if ! need packwiz && [ ! -x "$HOME/go/bin/packwiz" ]; then
+  need go || { echo "Installing Go to build packwiz (asks for your password)"; sudo pacman -S --needed go; }
+  go install github.com/packwiz/packwiz@latest
+fi
+
+if [ ! -d "$REPO/.git" ]; then git clone https://github.com/Switz-000/kolkov-pack.git "$REPO"; fi
+git -C "$REPO" config user.name "Switz-000"
+git -C "$REPO" config user.email "68718458+Switz-000@users.noreply.github.com"
+
+mkdir -p "$(dirname "$BIN")"
+cp "$REPO/tools/prism-sync.sh" "$BIN"; chmod +x "$BIN"
+
+if ! git -C "$REPO" push --dry-run -q 2>/dev/null; then
+  echo
+  echo "GitHub push isn't set up yet. Easiest: sudo pacman -S github-cli; gh auth login; gh auth setup-git"
+  echo "Then run this installer again."
+  exit 1
+fi
+
+echo
+echo "Done. In Prism: your instance → Edit → Settings → Custom commands → tick Custom commands,"
+echo "and set Post-exit command to:"
+echo
+echo "  $BIN"
+echo
+echo "After every game session, new or removed mods and changed configs are pushed to GitHub."
+echo "Log: $HOME/kolkov-sync.log"

@@ -42,7 +42,11 @@ Mods you drop into the `mods` folder yourself (a minimap, shaders, ...) are kept
 
 The repo is a [packwiz](https://packwiz.infra.link/) pack: `mods/*.pw.toml` say where each jar is downloaded from (Modrinth or CurseForge) and its hash; `config/` is copied as is; `index.toml` lists every file with its hash. Friends' launchers read `pack.toml` from the `main` branch.
 
-Changing mods by hand, from this folder:
+### Automatic sync from Prism (Linux)
+
+Run once: `bash <(curl -sL https://raw.githubusercontent.com/Switz-000/kolkov-pack/main/tools/install.sh)`. It clones this repo to `~/kolkov-pack`, installs packwiz if needed and copies `tools/prism-sync.sh` to `~/.local/bin/kolkov-sync`. Set that as the instance's **Post-exit command** in Prism. After every session it adds and removes mods (Modrinth, CurseForge, or plain jars), copies configs, marks client-only mods, commits and pushes. Friends get it on their next Play, the server on its next start.
+
+### Changing mods by hand, from this folder:
 
 ```
 packwiz modrinth add <slug-or-url>      # add from Modrinth

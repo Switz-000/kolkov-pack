@@ -1,5 +1,7 @@
 README.md
 .git/
 .gitattributes
+tools/
 config/resourceful-config-web.json
 config/jei/world/
+config/.stfolder/

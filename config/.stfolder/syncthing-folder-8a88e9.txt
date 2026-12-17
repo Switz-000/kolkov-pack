@@ -1,5 +1,0 @@
-# This directory is a Syncthing folder marker.
-# Do not delete.
-
-folderID: mc-create-config
-created: 2026-12-16T15:35:35Z
