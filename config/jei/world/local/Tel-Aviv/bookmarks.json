@@ -1,0 +1,18 @@
+[
+  {"version":2},
+  {"recipe":"sophisticatedbackpacks:backpack","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"},
+  {"ingredient":{"id":"minecraft:spruce_planks"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"minecraft:goat_horn","components":"{\"minecraft:instrument\":\"minecraft:feel_goat_horn\"}"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"recipe":"sophisticatedbackpacks:crafting_upgrade","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"},
+  {"ingredient":{"id":"minecraft:slime_ball"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"recipe":"immersive_aircraft:biplane","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"},
+  {"recipe":"sophisticatedbackpacks:smelting_upgrade","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"},
+  {"recipe":"sophisticatedbackpacks:feeding_upgrade","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"},
+  {"ingredient":{"id":"tide:obsidian_fragment"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"recipe":"refinedstorage:controller","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"},
+  {"recipe":"refinedstorage:storage_housing","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"},
+  {"recipe":"refinedstorage:1k_storage_part","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"},
+  {"recipe":"powergrid:crafting/copper_coil","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"},
+  {"recipe":"create:crafting/kinetics/mechanical_press","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"},
+  {"recipe":"powergrid:mechanical_crafting/generator_induction_rotor","recipeType":"create:mechanical_crafting","bookmarkType":"RECIPE"}
+]

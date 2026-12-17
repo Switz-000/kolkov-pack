@@ -1,0 +1,16 @@
+#Each level will multiply the loot drops by this amount
+# Default: 0.10000000149011612
+# Range: 0.0 ~ 3.4028234663852886E38
+global_extra_timeless_loot_drops = 0.10000000149011612
+#How many base rolls to do per chest
+# Default: 5
+# Range: > 0
+base_chest_rolls = 5
+#If true, players swap to a separate inventory inside the Timeless. If false, they keep the same inventory inside and outside.
+inventory_swap = true
+#If true, players can place blocks inside the Timeless.
+allow_block_placing = false
+#If true, players can break any block inside the Timeless. If false, only blocks tagged echoes:breakable_in_timeless can be broken.
+allow_block_breaking = false
+#If true, players slowly regenerate health inside the Timeless like they would with a full hunger bar.
+natural_regeneration = false

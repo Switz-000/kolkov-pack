@@ -1,0 +1,14 @@
+[
+  {"version":2},
+  {"recipe":"create:crafting/kinetics/steam_engine","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"},
+  {"recipe":"powergrid:crafting/generator_housing","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"},
+  {"recipe":"powergrid:crafting/device_connector","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"},
+  {"ingredient":{"id":"powergrid:wire_connector"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"createbigcannons:spring_wire"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"recipe":"refinedstorage:1k_storage_disk","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"},
+  {"recipe":"refinedstorage:64k_storage_disk","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"},
+  {"recipe":"refinedstorage:raw_advanced_processor","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"},
+  {"recipe":"refinedstorage:raw_improved_processor","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"},
+  {"recipe":"powergrid:crafting/power_resistor","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"},
+  {"recipe":"refinedstorage:grid","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"}
+]

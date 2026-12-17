@@ -1,0 +1,13 @@
+name = "pai quero ir pra israel"
+author = "Switz_000"
+version = "1.0.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "204e58b67a91b028d625a7a34fd8c79f974ee74e514cad375414d3680de3dbc9"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.268"
