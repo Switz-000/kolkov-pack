@@ -30,10 +30,17 @@ mkdir -p "$(dirname "$BIN")"
 printf '#!/usr/bin/env bash\ngit -C "%s" pull -q --ff-only\nexec bash "%s/tools/prism-sync.sh" "$@"\n' "$REPO" "$REPO" > "$BIN"
 chmod +x "$BIN"
 
-if ! git -C "$REPO" push --dry-run -q 2>/dev/null; then
+if ! err=$(git -C "$REPO" push --dry-run -q 2>&1); then
   echo
-  echo "GitHub push isn't set up yet. Easiest: sudo pacman -S github-cli; gh auth login; gh auth setup-git"
-  echo "Then run this installer again."
+  echo "Test push to GitHub failed. Git said:"
+  echo "$err" | sed 's/^/  /'
+  echo
+  if echo "$err" | grep -qiE 'authentication|credential|could not read username|permission denied|403'; then
+    echo "Push isn't set up yet. Easiest: sudo pacman -S github-cli; gh auth login; gh auth setup-git"
+  else
+    echo "Push access looks fine; the error above is the real problem."
+  fi
+  echo "Then run this installer again (bash $REPO/tools/install.sh)."
   exit 1
 fi
 
