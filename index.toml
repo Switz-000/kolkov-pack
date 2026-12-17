@@ -669,14 +669,6 @@ file = "config/ferritecore-mixin.toml"
 hash = "b6c85cb392f799ed932ffe8d6051f48a283a0df3f8674acf4f8d89341836e686"
 
 [[files]]
-file = "config/firstaid-client.toml"
-hash = "5bb516b4f5bdf7f34ce89f19ffa37b1382b4aec2bb83d00cb5d3089233b68714"
-
-[[files]]
-file = "config/firstaid-common.toml"
-hash = "8fead6b99c238891457c88907dbc8858778ea8004ab7084f73a9c5bc1329d18b"
-
-[[files]]
 file = "config/flywheel-client.toml"
 hash = "56ae446d10d2eb37b313dc897d6b86a65d06cb74af9e663eb7f67ed04a16fefc"
 
@@ -1551,10 +1543,6 @@ metafile = true
 file = "mods/ferrite-core.pw.toml"
 hash = "73360e397134d238ee8fd21d33fd7f9275e9441f74f8f1b6ed92278877c0b9f1"
 metafile = true
-
-[[files]]
-file = "mods/first-aid-enhanced-neoforge-1.21.1-2.0.0.jar"
-hash = "114ae558c4cc8f93b93d2a7929363b3c2c6b498a451de064d6475b18030a383a"
 
 [[files]]
 file = "mods/forgified-fabric-api.pw.toml"
