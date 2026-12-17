@@ -58,5 +58,5 @@ git commit -am "..." && git push
 ```
 
 - `side = "client"` in a `.pw.toml` keeps a mod off the server (shaders, minimaps, Sodium...). `side = "both"` is the default.
-- Any `.jar` placed directly in `mods/` is shipped as is (used for Butchery Compats, which isn't on Modrinth or CurseForge).
+- Any `.jar` placed directly in `mods/` is shipped as is. Used for mods on CurseForge whose authors turned off third-party downloads (Butchery Compats, First Aid Enhanced): a CurseForge link to them makes every friend's update stop and ask for a manual download. They are listed in `tools/jar-only.txt` so the Prism sync never turns them into links. Add a mod there when `packwiz curseforge add` works but friends' updates then fail with "excluded from the CurseForge API".
 - Minecraft and NeoForge versions live in `pack.toml`. If NeoForge changes, friends also need to change it in Prism (**Edit → Version**).

@@ -1,0 +1,3 @@
+# Jars that stay plain files in mods/ (CurseForge third-party downloads are off for them).
+butchery_compats-*.jar
+first-aid-enhanced-*.jar

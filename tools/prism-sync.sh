@@ -55,7 +55,15 @@ for fn in "${!inpack[@]}"; do
 done
 # Safety: never strip the pack because of a half-loaded folder.
 [ "${#removed[@]}" -le $(( ${#inpack[@]} / 3 )) ] || { git checkout -q -- mods; git clean -qfd mods; notify "would remove ${#removed[@]} mods, looks wrong, nothing synced"; exit 1; }
+# CurseForge mods whose authors block third-party downloads stay plain jars (see tools/jar-only.txt):
+# a link to them would stop every friend's update. Hide them from detect, then put them back.
+hold=$(mktemp -d)
+while read -r g; do
+  [[ -z $g || $g == \#* ]] && continue
+  for f in mods/$g; do mv "$f" "$hold/"; done
+done < tools/jar-only.txt
 ls mods/*.jar >/dev/null 2>&1 && packwiz curseforge detect >/dev/null 2>&1
+mv "$hold"/*.jar mods/ 2>/dev/null; rmdir "$hold"
 
 # Sides: client-only mods stay off the server.
 for f in mods/*.pw.toml; do
