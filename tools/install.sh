@@ -13,7 +13,15 @@ if ! need packwiz && [ ! -x "$HOME/go/bin/packwiz" ]; then
   go install github.com/packwiz/packwiz@latest
 fi
 
-if [ ! -d "$REPO/.git" ]; then git clone https://github.com/Switz-000/kolkov-pack.git "$REPO"; fi
+if [ ! -d "$REPO/.git" ]; then git clone https://github.com/Switz-000/kolkov-pack.git "$REPO"
+else
+  # An existing copy may be behind GitHub (then the push test below would fail). Bring it up to
+  # date; anything half-done from an old sync is dropped, GitHub has the real state.
+  git -C "$REPO" fetch -q origin
+  git -C "$REPO" checkout -q main
+  git -C "$REPO" reset -q --hard origin/main
+  git -C "$REPO" clean -qfd
+fi
 git -C "$REPO" config user.name "Switz-000"
 git -C "$REPO" config user.email "68718458+Switz-000@users.noreply.github.com"
 
