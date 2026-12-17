@@ -48,7 +48,8 @@
     "com.seibel.distanthorizons.common.wrappers.gui.classicConfig.DhConfigScreen_neoforge": true,
     "net.minecraft.client.gui.screens.options.AccessibilityOptionsScreen": true,
     "com.refinedmods.refinedstorage.common.grid.screen.CraftingGridScreen": true,
-    "earth.terrarium.chipped.client.screens.WorkbenchScreen": true
+    "earth.terrarium.chipped.client.screens.WorkbenchScreen": true,
+    "xaero.common.gui.GuiAddWaypoint": true
   },
   "hideBackground": {
     "top.theillusivec4.curios.client.gui.CuriosScreen": true,
