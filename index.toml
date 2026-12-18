@@ -10,7 +10,7 @@ hash = "6003299fd97cb6b383ca3df88a2a676c565585799b1e14bb2987617ee189c7c2"
 
 [[files]]
 file = "config/DistantHorizons.toml"
-hash = "7bf4c412c3839a1add06162dd91f183032e57ab7b4dcae0e52aa11cc83747ede"
+hash = "3c1beac9d67eb8f42602e046797f97308ef8f08af32c153e3dc0b509107a5df5"
 
 [[files]]
 file = "config/MouseTweaks.cfg"
@@ -1058,7 +1058,7 @@ hash = "7ee52e08dd7e4e213001ccaf384819a1aac3f589925fc1a4b0fd38b9c753598f"
 
 [[files]]
 file = "config/sound_physics_remastered/soundphysics.properties"
-hash = "9573c64dd047712ef1c7ec7f8e2a2b442906f7272eb0c0c73986fc876a3e6235"
+hash = "9692d6d938adce776761f79b1b8b101390f7ce5ae7e712ae9a656696d0a7a049"
 
 [[files]]
 file = "config/sounds/chat.json"

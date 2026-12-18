@@ -16,7 +16,7 @@ LOG="$REPO/../kolkov-sync.log"
 # Client-only mods: kept off the server. Same list the server uses.
 CLIENT_ONLY='sodium-* iris-* Essential_* xaerominimap-* xaeroworldmap-* entityculling-* dynamic-fps-* ImmediatelyFast-* chat_heads-* chatanimation-* Controlling-* InvMove-* notenoughanimations-* skinlayers3d-* sound-physics-remastered-* sounds-* MouseTweaks-* modelfix-* lambdynamiclights-* libIPN-* Searchables-* CutThrough-* voxy-* roxy-*'
 # Config paths that are per player, per machine or per world, never shipped (regex on the path under config/).
-CFG_SKIP='^(jei/world/|resourceful-config-web\.json$|libipn/|crash_assistant/|fml\.toml$|iris\.properties$|fabric/indigo-renderer\.properties$|invmove/unrecognized\.json$)'
+CFG_SKIP='^(DistantHorizons\.toml$|sodium-options\.json$|jei/world/|resourceful-config-web\.json$|libipn/|crash_assistant/|fml\.toml$|iris\.properties$|fabric/indigo-renderer\.properties$|invmove/unrecognized\.json$)'
 
 log() { echo "$(date '+%F %T') $*" | tee -a "$LOG"; }
 notify() { command -v notify-send >/dev/null && notify-send "kolkov-pack" "$1"; log "$1"; }
