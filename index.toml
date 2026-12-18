@@ -1515,11 +1515,6 @@ hash = "f22123961d6fd48c33572b1e4183acd88599552c676f2ce32a7ebc53c0f2280c"
 metafile = true
 
 [[files]]
-file = "mods/essential.pw.toml"
-hash = "d22716ce357af6e0685aadbfc4ecf78a97a7b922eb87fc8a8a9a48aa6408d2d2"
-metafile = true
-
-[[files]]
 file = "mods/estrogen.pw.toml"
 hash = "77ff717a26667119935730227356d7b56a8b97c7129797a1f06f5354562103b8"
 metafile = true
