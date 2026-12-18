@@ -9,10 +9,6 @@ file = "config/CoroUtil/General.toml"
 hash = "6003299fd97cb6b383ca3df88a2a676c565585799b1e14bb2987617ee189c7c2"
 
 [[files]]
-file = "config/DistantHorizons.toml"
-hash = "3c1beac9d67eb8f42602e046797f97308ef8f08af32c153e3dc0b509107a5df5"
-
-[[files]]
 file = "config/MouseTweaks.cfg"
 hash = "4069ce1a439d8c37453c1b1e9f2037e0942674c7e48723a39b37eab245792ad4"
 
@@ -1480,11 +1476,6 @@ metafile = true
 [[files]]
 file = "mods/diagonal-fences.pw.toml"
 hash = "632743d54d410c8b78fb92c94d8f3bb6a7a3faed45171f91e554877f94f82163"
-metafile = true
-
-[[files]]
-file = "mods/distanthorizons.pw.toml"
-hash = "2a53305675ed19d31c4cfb445cf93c07488ff50ae35fd572490ed174e2844138"
 metafile = true
 
 [[files]]
