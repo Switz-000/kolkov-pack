@@ -974,7 +974,7 @@ hash = "722f7545a5a592f0aed25ae8dd0a4f53f7abaf0bb53da96417d87e9096e75631"
 
 [[files]]
 file = "config/sereneseasons/seasons.toml"
-hash = "938b7f72bb0b78e1a2449db430a3c517e4904fae420c44cee62a5be3daedbf21"
+hash = "f646e74dc3c9706241946691c1ef9df8c776a39c2e2528199ea1fca760e0ccd5"
 
 [[files]]
 file = "config/simplebedrockmodel-client.toml"
